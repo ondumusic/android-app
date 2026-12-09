@@ -67,7 +67,7 @@ class ApiClient(
 
     /** Best-effort — local state is cleared even if the server call fails. */
     suspend fun deleteSession() {
-        runCatching { http.newCall(request("auth/session").delete().build()).await().close() }
+        val _ = runCatching { http.newCall(request("auth/session").delete().build()).await().close() }
     }
 
     // Sync

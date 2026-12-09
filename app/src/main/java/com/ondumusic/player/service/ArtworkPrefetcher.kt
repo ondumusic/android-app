@@ -37,6 +37,6 @@ class ArtworkPrefetcher(
 
     /** Drops what hasn't started, for a sign-out: those covers belong to the old library. */
     fun clear() {
-        while (queue.tryReceive().isSuccess) Unit
+        while (queue.tryReceive().isSuccess) {}
     }
 }

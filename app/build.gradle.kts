@@ -11,7 +11,9 @@ plugins {
 
 android {
     namespace = "com.ondumusic.player"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
 
     defaultConfig {
         applicationId = "com.ondumusic.ondu"
